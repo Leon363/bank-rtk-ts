@@ -1,7 +1,7 @@
 import {useState} from "react";
 import {deposit, withdraw} from "../features/balance/balanceSlice.ts";
-import {fetchQuote} from "../features/api/quoteActions.ts";
 import {useAppDispatch} from "../app/hooks.ts";
+import {fetchQuotes} from "../features/api/quoteActions.ts";
 
 const Operation = () => {
     const [sum, setSum] = useState(0);
@@ -30,7 +30,7 @@ const Operation = () => {
             </div>
             <div className={'flex justify-center mt-2'}>
                 <button
-                    onClick={() => dispatch(fetchQuote())}
+                    onClick={() => dispatch(fetchQuotes())}
                     className={'bg-blue-300 hover:bg-blue-500 text-white font-bold py-2 px-9 rounded-lg'}
                 >Get quote
                 </button>
